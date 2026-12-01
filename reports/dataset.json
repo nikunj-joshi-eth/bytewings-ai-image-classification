@@ -1,0 +1,32 @@
+{
+  "daisy": {
+    "source": 633,
+    "train": 443,
+    "validation": 95,
+    "test": 95
+  },
+  "dandelion": {
+    "source": 898,
+    "train": 628,
+    "validation": 135,
+    "test": 135
+  },
+  "roses": {
+    "source": 641,
+    "train": 448,
+    "validation": 96,
+    "test": 97
+  },
+  "sunflowers": {
+    "source": 699,
+    "train": 487,
+    "validation": 105,
+    "test": 105
+  },
+  "tulips": {
+    "source": 799,
+    "train": 558,
+    "validation": 120,
+    "test": 120
+  }
+}

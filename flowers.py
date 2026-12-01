@@ -65,5 +65,5 @@ def infer(model, image):
     heat = grad_cam(model, batch, int(probabilities.argmax()))
     overlay = np.asarray(image, dtype=float)
     red = np.array([255, 36, 12])
-    alpha = heat[..., None] * 0.65
+    alpha = tf.image.resize(heat[..., None], (SIZE, SIZE)).numpy() * 0.65
     return probabilities, image, Image.fromarray((overlay * (1 - alpha) + red * alpha).astype("uint8"))
