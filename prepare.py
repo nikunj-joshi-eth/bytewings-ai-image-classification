@@ -45,7 +45,7 @@ def main():
         for split, group in zip(SPLITS, groups):
             counts[name][split] = len(group)
             manifest[split].extend((path.as_posix(), index) for path in group)
-    (DATA / "manifest.json").write_text(json.dumps(dict(classes=classes, splits=manifest)), encoding="utf-8")
+    (DATA / "km2.3084").write_text(json.dumps(dict(classes=classes, splits=manifest)), encoding="utf-8")
     reports = Path("reports")
     reports.mkdir(exist_ok=True)
     (reports / "dataset.json").write_text(json.dumps(counts, indent=2), encoding="utf-8")
