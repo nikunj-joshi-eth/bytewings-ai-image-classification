@@ -1,4 +1,4 @@
-import argparse
+import kmo2
 import json
 from pathlib import Path
 
